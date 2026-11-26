@@ -471,82 +471,22 @@ def load_sample_pair(sample_key: str) -> tuple[str, str]:
 
 
 # -----------------------------------------------------------------------------
-# 4. Sidebar: Telemetry & Model Controls
+# 4. Sidebar: Presets & Advanced Settings
 # -----------------------------------------------------------------------------
 with st.sidebar:
     st.markdown(
         """
-        <div style="display: flex; align-items: center; gap: 0.6rem; margin-bottom: 0.5rem;">
+        <div style="display: flex; align-items: center; gap: 0.6rem; margin-bottom: 0.75rem;">
             <div class="brand-icon">❄️</div>
             <div>
                 <div style="font-weight: 700; font-size: 1.1rem; color: #E0E8F0;">VectorMatch AI</div>
-                <div style="font-size: 0.72rem; color: #88B4CC; font-family: 'JetBrains Mono', monospace;">ENGINE WORKBENCH</div>
+                <div style="font-size: 0.72rem; color: #88B4CC;">Resume &amp; Job Matcher</div>
             </div>
         </div>
         """,
         unsafe_allow_html=True,
     )
 
-    st.markdown(
-        """
-        <div class="telemetry-chip" style="margin-bottom: 1rem; width: 100%; justify-content: center;">
-            <span class="pulsing-dot"></span>
-            <span>all-MiniLM-L6-v2 Ready</span>
-        </div>
-        """,
-        unsafe_allow_html=True,
-    )
-
-    st.markdown("### ⚙️ Scoring Parameters")
-
-    # Alpha parameter slider
-    alpha = st.slider(
-        "Semantic Weight (α)",
-        min_value=0.0,
-        max_value=1.0,
-        value=float(_cfg.ALPHA),
-        step=0.05,
-        help="Balance between semantic similarity (α) and extracted skill overlap (1 - α).",
-    )
-    sem_pct = int(round(alpha * 100))
-    skill_pct = 100 - sem_pct
-    st.markdown(
-        f"""
-        <div style="display: flex; justify-content: space-between; font-size: 0.75rem; color: #88B4CC; font-family: 'JetBrains Mono', monospace; margin-top: -0.5rem; margin-bottom: 0.75rem;">
-            <span>Semantic: <b>{sem_pct}%</b></span>
-            <span>Skill: <b>{skill_pct}%</b></span>
-        </div>
-        """,
-        unsafe_allow_html=True,
-    )
-
-    # Thresholds
-    with st.expander("Coverage Thresholds", expanded=False):
-        thresh_well = st.slider(
-            "Well Covered Threshold",
-            0.40,
-            0.90,
-            float(_cfg.THRESHOLD_WELL),
-            0.05,
-            help="Minimum cosine similarity to classify a requirement as Well Covered.",
-        )
-        thresh_partly = st.slider(
-            "Partly Covered Threshold",
-            0.20,
-            0.70,
-            float(_cfg.THRESHOLD_PARTLY),
-            0.05,
-            help="Minimum cosine similarity to classify a requirement as Partly Covered.",
-        )
-
-    # Baseline comparison toggle (Phase 5 ready)
-    with_baseline = st.checkbox(
-        "Compute TF-IDF Baseline",
-        value=False,
-        help="Compare dense neural embeddings with a classic keyword TF-IDF baseline.",
-    )
-
-    st.markdown("---")
     st.markdown("### 📁 Quick Presets")
 
     sample_choice = st.selectbox(
@@ -565,13 +505,49 @@ with st.sidebar:
             st.rerun()
 
     st.markdown("---")
+
+    with st.expander("⚙️ Advanced Settings", expanded=False):
+        alpha = st.slider(
+            "Semantic Weight (α)",
+            min_value=0.0,
+            max_value=1.0,
+            value=float(_cfg.ALPHA),
+            step=0.05,
+            help="Balance between semantic similarity (α) and extracted skill overlap (1 - α).",
+        )
+        sem_pct = int(round(alpha * 100))
+        skill_pct = 100 - sem_pct
+        st.caption(f"Semantic: **{sem_pct}%** • Skill: **{skill_pct}%**")
+
+        thresh_well = st.slider(
+            "Well Covered Threshold",
+            0.35,
+            0.90,
+            float(_cfg.THRESHOLD_WELL),
+            0.05,
+            help="Minimum cosine similarity to classify a requirement as Well Covered.",
+        )
+        thresh_partly = st.slider(
+            "Partly Covered Threshold",
+            0.15,
+            0.70,
+            float(_cfg.THRESHOLD_PARTLY),
+            0.05,
+            help="Minimum cosine similarity to classify a requirement as Partly Covered.",
+        )
+        with_baseline = st.checkbox(
+            "Compute TF-IDF Baseline",
+            value=False,
+            help="Compare dense neural embeddings with a classic keyword TF-IDF baseline.",
+        )
+
+    st.markdown("---")
     st.markdown(
         """
         <div style="font-size: 0.75rem; color: #627D98; line-height: 1.5;">
             🔒 <b>Privacy Guard</b><br>
-            • 100% offline & local processing<br>
-            • Contact info automatically redacted<br>
-            • Zero external API or telemetry calls
+            • Local &amp; offline processing<br>
+            • Contact info automatically redacted
         </div>
         """,
         unsafe_allow_html=True,
@@ -587,13 +563,9 @@ st.markdown(
         <div class="brand-title">
             <div class="brand-icon">⚡</div>
             <div>
-                <div>AI Resume & Job Matcher</div>
-                <div class="brand-subtitle">Semantic & Skill-Based Alignment Engine • Glacier Workbench</div>
+                <div>AI Resume &amp; Job Matcher</div>
+                <div class="brand-subtitle">Compare your resume against any job description with semantic &amp; skill matching</div>
             </div>
-        </div>
-        <div style="display: flex; gap: 0.6rem; align-items: center; flex-wrap: wrap;">
-            <span style="background: rgba(200, 160, 240, 0.15); color: #C8A0F0; border: 1px solid rgba(200, 160, 240, 0.3); padding: 0.25rem 0.65rem; border-radius: 6px; font-size: 0.75rem; font-family: 'JetBrains Mono', monospace; font-weight: 600;">v3.4-prod</span>
-            <span style="background: rgba(125, 211, 252, 0.12); color: #7DD3FC; border: 1px solid rgba(125, 211, 252, 0.3); padding: 0.25rem 0.65rem; border-radius: 6px; font-size: 0.75rem; font-family: 'JetBrains Mono', monospace; font-weight: 600;">Dense Vectors 384-D</span>
         </div>
     </div>
     """,
@@ -774,7 +746,14 @@ if "latest_result" in st.session_state:
         tier_label = "Deficit / Low Match"
 
     skill_display = f"{skill_pct}%" if skill_pct is not None else "N/A"
-    baseline_display = f"{round(result.baseline_score * 100)}%" if result.baseline_score is not None else "—"
+    baseline_card = (
+        f'<div class="micro-card">'
+        f'<div class="micro-card-label">Baseline (TF-IDF)</div>'
+        f'<div class="micro-card-value" style="color: #88B4CC;">{round(result.baseline_score * 100)}%</div>'
+        f'</div>'
+        if result.baseline_score is not None
+        else ""
+    )
 
     st.markdown(
         f"""
@@ -786,23 +765,14 @@ if "latest_result" in st.session_state:
             </div>
             <div class="metric-subgrid">
                 <div class="micro-card">
-                    <div class="micro-card-label">Semantic Similarity</div>
+                    <div class="micro-card-label">Semantic Match</div>
                     <div class="micro-card-value" style="color: #7DD3FC;">{sem_pct}%</div>
                 </div>
                 <div class="micro-card">
-                    <div class="micro-card-label">Skill Overlap</div>
+                    <div class="micro-card-label">Skill Match</div>
                     <div class="micro-card-value" style="color: #34D399;">{skill_display}</div>
                 </div>
-                <div class="micro-card">
-                    <div class="micro-card-label">Blend Weights</div>
-                    <div class="micro-card-value" style="color: #C8A0F0; font-size: 1.05rem; padding-top: 0.2rem;">
-                        {int(round(result.alpha_used * 100))}% / {100 - int(round(result.alpha_used * 100))}%
-                    </div>
-                </div>
-                <div class="micro-card">
-                    <div class="micro-card-label">Baseline (TF-IDF)</div>
-                    <div class="micro-card-value" style="color: #88B4CC;">{baseline_display}</div>
-                </div>
+                {baseline_card}
             </div>
         </div>
         """,
@@ -912,11 +882,6 @@ if "latest_result" in st.session_state:
                     <div>
                         <span style="color: #88B4CC; font-family: 'JetBrains Mono', monospace; font-size: 0.75rem; margin-right: 0.4rem;">#{idx}</span>
                         <span class="evidence-req-text">{ev.requirement.text}</span>
-                        <div style="margin-top: 0.25rem;">
-                            <span style="font-size: 0.7rem; color: #627D98; font-family: 'JetBrains Mono', monospace;">
-                                Category: {ev.requirement.section_type} • Weight: {ev.requirement.weight}
-                            </span>
-                        </div>
                     </div>
                     <span class="coverage-tag {tag_class}">{tag_text}</span>
                 </div>
