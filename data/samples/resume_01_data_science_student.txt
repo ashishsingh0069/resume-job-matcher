@@ -1,0 +1,39 @@
+Priya Sharma
+
+SUMMARY
+Final-year B.Tech student in Computer Science with a strong foundation in machine
+learning, data analysis, and Python-based development. Seeking a data science
+internship to apply academic knowledge to real-world problems.
+
+EDUCATION
+B.Tech Computer Science, Delhi Technical Campus, Greater Noida
+Expected Graduation: June 2027  |  CGPA: 8.4 / 10
+
+TECHNICAL SKILLS
+Python, NumPy, Pandas, Scikit-learn, Matplotlib, Seaborn, SQL, Git, Jupyter
+
+PROJECTS
+Customer Churn Prediction
+- Built a binary classification model using logistic regression and random forest
+  to predict customer churn on a telecom dataset (15,000 rows).
+- Achieved 87% accuracy and an F1-score of 0.84 using scikit-learn.
+- Visualised feature importance with Matplotlib and presented findings to faculty.
+
+Movie Genre Classification
+- Developed a multi-label text classifier using TF-IDF features and a
+  one-vs-rest logistic regression pipeline to assign genres to movie plot summaries.
+- Dataset: 10,000 plots from a public Kaggle dataset.
+
+EXPERIENCE
+Data Analytics Intern, XYZ Solutions Pvt. Ltd., June 2025 – August 2025
+- Cleaned and transformed large CSV datasets using Pandas for a retail client.
+- Created interactive dashboards in Google Sheets and Matplotlib.
+- Reduced manual reporting time by roughly 30% through automated scripts.
+
+CERTIFICATIONS
+Machine Learning Specialisation, Coursera (Andrew Ng), 2025
+Python for Data Science, NPTEL, 2024
+
+ADDITIONAL
+- Participated in two college-level hackathons; placed second in data track.
+- Active contributor to the college technical society.

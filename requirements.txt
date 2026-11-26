@@ -1,0 +1,26 @@
+# requirements.txt
+# AI-Powered Resume & Job Matching System
+# Versions pinned after first successful install on Python 3.11 / Windows 11.
+# Run: pip install -r requirements.txt
+
+# --- Core ML & NLP ---
+sentence-transformers>=2.7
+scikit-learn>=1.4
+numpy>=1.26
+
+# --- Document parsing ---
+pymupdf>=1.24              # fitz — PDF text extraction
+pdfplumber>=0.10           # pure-Python PDF fallback
+python-docx>=1.1           # DOCX parsing
+
+# --- Data handling ---
+pandas>=2.2
+
+# --- Web UI ---
+streamlit>=1.35
+
+# --- Testing ---
+pytest>=8.0
+
+# --- Optional (used by classifier and storage, Phase 6) ---
+# joblib>=1.4,<2.0

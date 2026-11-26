@@ -1,0 +1,35 @@
+Machine Learning Engineer – Language Understanding
+
+About the Role
+We are building intelligent document-understanding products that turn unstructured
+text into structured insights.  This is an individual-contributor role with high
+autonomy and direct product impact.
+
+What We Are Looking For
+- Demonstrated ability to construct and evaluate text-processing workflows from
+  raw data to production-ready output.  (Note: this is what some organisations
+  call an "NLP pipeline".)
+- Hands-on experience adapting pre-trained neural language models to new tasks.
+  (We use the term "fine-tuning" internally.)
+- Familiarity with computing vector representations of sentences and using them
+  for search or similarity tasks.  (You may know these as "sentence embeddings"
+  or "dense retrieval".)
+- Proficiency in Python and at least one deep-learning toolkit.
+- Experience packaging and shipping ML-backed services so they run reliably in
+  a server environment.  (Containerisation with Docker or equivalent.)
+
+Responsibilities
+- Research and prototype new model architectures or prompting strategies on
+  small proof-of-concept datasets.
+- Optimise existing inference pipelines to meet latency budgets on CPU hardware.
+- Write clear experiment logs and share findings with the research team.
+- Contribute to technical documentation that non-ML teammates can follow.
+
+Preferred
+- Experience with transformer architectures and attention mechanisms.
+- Knowledge of vector databases or approximate nearest-neighbour search libraries.
+- Exposure to evaluation frameworks for generative or extractive tasks.
+
+We Offer
+Flexible working hours, GPU cluster access for experiments, conference travel
+budget, and a collaborative research culture.

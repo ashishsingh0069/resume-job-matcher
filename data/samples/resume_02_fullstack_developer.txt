@@ -1,0 +1,42 @@
+Arjun Mehta
+
+OBJECTIVE
+Full-stack software developer with two years of professional experience building
+REST APIs and React-based front ends. Looking for a senior developer role to deepen
+backend expertise and contribute to scalable product teams.
+
+TECHNICAL SKILLS
+JavaScript, TypeScript, React, Node.js, Python, SQL, PostgreSQL, MongoDB,
+Docker, Git, GitHub Actions, REST API, Agile, Jira
+
+WORK EXPERIENCE
+Software Developer, BrightCode Technologies, Bengaluru, July 2024 – Present
+- Developed and maintained six production microservices using Node.js and
+  Express, serving over 20,000 daily active users.
+- Implemented JWT authentication and role-based access control across the
+  platform.
+- Reduced API response time by 40% by introducing Redis caching.
+- Collaborated in a cross-functional agile team of eight engineers and two
+  product managers using two-week sprints.
+- Wrote and maintained Docker Compose files for local development environments.
+
+Junior Web Developer, NextPage Solutions, Noida, June 2023 – June 2024
+- Built reusable React components and integrated them with REST APIs.
+- Maintained a PostgreSQL database schema and wrote optimised SQL queries.
+- Participated in code reviews and contributed to technical documentation.
+
+PROJECTS
+Inventory Management Dashboard
+- Designed a React dashboard backed by a FastAPI + PostgreSQL REST API.
+- Containerised the application using Docker; deployed on a cloud VM.
+
+Personal Finance Tracker
+- Full-stack application using React, Node.js, and MongoDB Atlas.
+- Implemented budget categorisation and monthly spending charts with Plotly.
+
+EDUCATION
+B.Sc. Information Technology, Gautam Buddha University, 2023 — CGPA 7.9
+
+CERTIFICATIONS
+AWS Certified Cloud Practitioner, 2024
+Docker Fundamentals, LinkedIn Learning, 2023

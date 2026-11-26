@@ -1,0 +1,28 @@
+Data Science Intern
+
+About the Company
+We are a fast-growing analytics startup helping retail businesses make smarter
+decisions from their data. We believe in learning by doing.
+
+Responsibilities
+- Explore and clean large tabular datasets to prepare them for modelling.
+- Build predictive models using supervised learning techniques.
+- Create charts and summaries that communicate results to non-technical stakeholders.
+- Collaborate with senior data scientists during the model development cycle.
+- Document experiments, assumptions, and outcomes clearly.
+
+Requirements
+- Proficiency in Python; experience with data manipulation libraries (NumPy, Pandas).
+- Understanding of core machine learning concepts: classification, regression, model evaluation.
+- Ability to write SQL queries to extract and aggregate data.
+- Familiarity with version control (Git).
+- Clear written and verbal communication skills.
+
+Preferred
+- Experience with data visualisation tools such as Matplotlib or Seaborn.
+- Exposure to Scikit-learn or similar ML frameworks.
+- Basic knowledge of cloud platforms (GCP, AWS).
+
+How to Apply
+Submit your resume and a short cover letter describing a project you built using
+real-world data.

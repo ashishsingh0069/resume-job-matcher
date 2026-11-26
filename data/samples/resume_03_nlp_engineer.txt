@@ -1,0 +1,41 @@
+Meera Pillai
+
+PROFILE
+NLP researcher and machine learning engineer with a postgraduate background in
+artificial intelligence. Experienced in building text-processing pipelines,
+fine-tuning transformer models, and deploying models as REST services.
+
+EDUCATION
+M.Tech Artificial Intelligence, IIT Hyderabad, 2024 — CGPA 8.7
+B.E. Electronics and Communication, BITS Pilani, 2022
+
+TECHNICAL SKILLS
+Python, PyTorch, TensorFlow, Hugging Face Transformers, Sentence Transformers,
+spaCy, NLTK, scikit-learn, NumPy, Pandas, FastAPI, Docker, SQL, Git, Linux
+
+RESEARCH AND PROJECTS
+Multilingual Sentiment Analysis (M.Tech Thesis)
+- Fine-tuned mBERT and XLM-RoBERTa on a curated dataset of 80,000 social media
+  posts across five Indian languages.
+- Achieved macro-F1 of 0.81, outperforming the baseline FastText model by 9 pp.
+- Published the dataset under a Creative Commons licence.
+
+Resume Screening Prototype
+- Built a semantic search tool to rank resumes against a job description using
+  Sentence Transformers and cosine similarity.
+- Deployed a FastAPI REST endpoint; containerised with Docker for reproducibility.
+
+Question Answering System
+- Implemented an extractive QA pipeline using the Hugging Face question-answering
+  pipeline on the SQuAD 2.0 dataset.
+- Optimised inference latency by batching and caching encoded passages.
+
+EXPERIENCE
+AI Research Intern, Clarity Labs AI, Hyderabad, Jan 2024 – June 2024
+- Designed and ran NLP experiments for a document-summarisation product.
+- Reduced summarisation pipeline processing time by 35% through model quantisation.
+- Documented all experiments in an internal knowledge base.
+
+CERTIFICATIONS
+Deep Learning Specialisation, deeplearning.ai, 2023
+Certified Kubernetes Application Developer (CKAD), 2024

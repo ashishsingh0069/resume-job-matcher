@@ -1,0 +1,4 @@
+# scripts/
+# Evaluation and fairness scripts are implemented in Phase 5.
+# - evaluate_baseline.py
+# - fairness_check.py

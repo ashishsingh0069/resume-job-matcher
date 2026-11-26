@@ -1,0 +1,32 @@
+Backend Engineer – Node.js & Cloud
+
+Who We Are
+We are a B2B SaaS platform for mid-sized enterprises.  Our engineering team is
+distributed across three cities and ships weekly.
+
+What You Will Do
+- Design and implement scalable REST services consumed by web and mobile clients.
+- Maintain and extend our PostgreSQL schema; write performant queries.
+- Integrate third-party services using authenticated HTTP calls.
+- Participate in weekly code reviews and share feedback constructively.
+- Write integration and unit tests to keep the code base reliable.
+- Contribute to incident response and on-call rotations.
+
+Requirements
+- Three or more years of professional experience writing server-side JavaScript or TypeScript.
+- Strong grasp of SQL and relational database design.
+- Hands-on experience building and shipping containerised services with Docker.
+- Comfort with agile workflows and issue-tracking tools such as Jira.
+- Good written communication: pull request descriptions, runbook updates, and async discussions.
+
+Preferred
+- Experience with any cloud provider (AWS, GCP, or Azure).
+- Knowledge of Redis or another in-memory data store.
+- Exposure to CI/CD pipelines (GitHub Actions, GitLab CI, or Jenkins).
+
+Benefits
+Competitive salary, health insurance, flexible remote work policy, annual learning budget.
+
+Equal Opportunity
+We are committed to an inclusive hiring process.  All qualified applicants will receive
+consideration without regard to age, gender, religion, or national origin.
